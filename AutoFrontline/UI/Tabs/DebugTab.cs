@@ -31,7 +31,7 @@ public static class DebugTab
         {
             MirageUi.Text(I18n.Format("debug.last_moveto", GameCoords.FormatDisplay(target)));
             MirageUi.Text(
-                $"/vnav moveto {GameCoords.FormatCommand(target)}",
+                $"MoveTo {GameCoords.FormatDisplay(target)}",
                 color: MirageUi.Color.Secondary);
         }
         else

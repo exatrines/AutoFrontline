@@ -6,12 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.7.0.0] - 2027-01-01
+
 ### Added
 
 - Added `CONTRIBUTING.md`, synced from the shared contributing guide
 
 ### Changed
 
+- Required navigation plugin is MappingTheRealm instead of vnavmesh. Movement uses MappingTheRealm IPC (`MoveTo` / `Stop`); mount and dismount stay on Auto Frontline
 - README layout: centered plugin icon, English | Japanese switch, pink and white Release / Changelog / License badges, and a Contributing section
 - Moved the Japanese README to `docs/README.ja.md`
 - Restored the full GNU AGPL v3 license text
@@ -286,7 +289,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Mount, movement, and auto-leave at match end
 - Settings UI (General / Debug)
 
-[Unreleased]: https://github.com/exatrines/AutoFrontline/compare/v1.6.0.0...HEAD
+[Unreleased]: https://github.com/exatrines/AutoFrontline/compare/v1.7.0.0...HEAD
+[1.7.0.0]: https://github.com/exatrines/AutoFrontline/compare/v1.6.0.0...v1.7.0.0
 [1.6.0.0]: https://github.com/exatrines/AutoFrontline/compare/v1.5.0.0...v1.6.0.0
 [1.5.0.0]: https://github.com/exatrines/AutoFrontline/compare/v1.4.1.0...v1.5.0.0
 [1.4.1.0]: https://github.com/exatrines/AutoFrontline/compare/v1.4.0.0...v1.4.1.0

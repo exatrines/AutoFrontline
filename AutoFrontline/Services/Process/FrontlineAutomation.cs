@@ -72,10 +72,13 @@ public static class FrontlineAutomation
         if (TrackedPlayerSync.ShouldDeferMovement)
             return;
 
+        if (!MappingTheRealmIpc.IsReady)
+            return;
+
         if (!EzThrottler.Throttle(FrontlineConstants.ThrottleMove, FollowTargetService.MoveRefreshIntervalMs))
             return;
 
-        if (!PlayerMovementGate.CanIssueVnavMoveTo)
+        if (!PlayerMovementGate.CanIssueMoveTo)
             return;
 
         var target = hasInitialMove

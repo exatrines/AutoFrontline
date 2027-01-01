@@ -20,7 +20,7 @@
   </a>
 </p>
 
-Auto Frontline is a Dalamud plugin that automates Frontline movement and combat with vnavmesh and Rotation Solver Reborn.
+Auto Frontline is a Dalamud plugin that automates Frontline movement and combat with MappingTheRealm and Rotation Solver Reborn.
 
 In **Loop** it queues Daily Frontline, enters, fights, and leaves up to a max count. In **Manual** you join from Contents Finder; auto-enter and auto-leave still apply when enabled. Follow prefers combat mode, then commander, then group movement.
 
@@ -37,6 +37,12 @@ https://raw.githubusercontent.com/exatrines/DalamudPlugins/refs/heads/main/plugi
 
 3. Run `/xlplugins` and install **Auto Frontline**
 
+MappingTheRealm is installed from the Puni.sh repository:
+
+```
+https://love.puni.sh/ment.json
+```
+
 ## Features
 
 - **Loop / Manual** — queue Daily Frontline automatically, or join from Contents Finder
@@ -49,7 +55,7 @@ https://raw.githubusercontent.com/exatrines/DalamudPlugins/refs/heads/main/plugi
 - **Experimental: auto limit break** — `/pvpaction` in combat mode, per job
 - **UI language** — follow the client, or lock English / Japanese
 
-Required plugins: [vnavmesh](https://github.com/awgil/ffxiv_navmesh), [Rotation Solver Reborn](https://github.com/FFXIV-CombatReborn/RotationSolverReborn).
+Required plugins: [MappingTheRealm](https://puni.sh/directory/puni.sh/mappingtherealm), [Rotation Solver Reborn](https://github.com/FFXIV-CombatReborn/RotationSolverReborn).
 
 ## Commands
 

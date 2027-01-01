@@ -20,7 +20,7 @@
   </a>
 </p>
 
-Auto Frontline は、vnavmesh と Rotation Solver Reborn を使って、フロントラインの移動と戦闘を自動化する Dalamud プラグインです。
+Auto Frontline は、MappingTheRealm と Rotation Solver Reborn を使って、フロントラインの移動と戦闘を自動化する Dalamud プラグインです。
 
 **Loop** では、デイリーフロントラインのキュー、入室、試合、退出を、設定した最大回数まで繰り返します。**Manual** では、コンテンツファインダーから自分で参加します。自動参加と自動退出は、有効にしていればそのまま使えます。追従の優先は、戦闘モード、軍師、集団行動の順です。
 
@@ -37,6 +37,12 @@ https://raw.githubusercontent.com/exatrines/DalamudPlugins/refs/heads/main/plugi
 
 3. `/xlplugins` を実行し、**Auto Frontline** をインストールする
 
+MappingTheRealm は Puni.sh のリポジトリから入れます。
+
+```
+https://love.puni.sh/ment.json
+```
+
 ## 機能
 
 - **Loop / Manual** — デイリーフロントラインを自動でキューに入れるか、コンテンツファインダーから参加できます
@@ -49,7 +55,7 @@ https://raw.githubusercontent.com/exatrines/DalamudPlugins/refs/heads/main/plugi
 - **実験的: オートリミットブレイク** — 戦闘モード中、ジョブごとに `/pvpaction` を使います
 - **UI 言語** — クライアントに合わせるか、英語 / 日本語に固定できます
 
-必須プラグイン: [vnavmesh](https://github.com/awgil/ffxiv_navmesh)、[Rotation Solver Reborn](https://github.com/FFXIV-CombatReborn/RotationSolverReborn)。
+必須プラグイン: [MappingTheRealm](https://puni.sh/directory/puni.sh/mappingtherealm)、[Rotation Solver Reborn](https://github.com/FFXIV-CombatReborn/RotationSolverReborn)。
 
 ## コマンド
 

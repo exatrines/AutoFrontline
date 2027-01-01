@@ -6,10 +6,10 @@ internal readonly record struct RequiredPlugin(string DisplayName, string Intern
 
 internal static class RequiredPlugins
 {
-    public static readonly RequiredPlugin VNavmesh = new("vnavmesh", "vnavmesh");
+    public static readonly RequiredPlugin MappingTheRealm = new("MappingTheRealm", "MappingTheRealm");
     public static readonly RequiredPlugin RotationSolver = new("Rotation Solver Reborn", "RotationSolver");
 
-    private static readonly RequiredPlugin[] All = [VNavmesh, RotationSolver];
+    private static readonly RequiredPlugin[] All = [MappingTheRealm, RotationSolver];
 
     public static IEnumerable<RequiredPlugin> Enumerate() => All;
 

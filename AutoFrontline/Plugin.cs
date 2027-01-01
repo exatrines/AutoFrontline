@@ -34,6 +34,7 @@ public sealed class Plugin : IDalamudPlugin
         EzCmd.Add("/autofrontline", PluginCommands.Handle, I18n.Get("command.help"));
         PluginDtr.Init();
         AllianceCommanderTracker.Init();
+        MappingTheRealmIpc.Init(pluginInterface);
 
         Svc.Framework.Update += OnFrameworkUpdate;
     }
@@ -43,6 +44,7 @@ public sealed class Plugin : IDalamudPlugin
     public void Dispose()
     {
         Svc.Framework.Update -= OnFrameworkUpdate;
+        MappingTheRealmIpc.Dispose();
         AllianceCommanderTracker.Dispose();
         I18n.Dispose();
         MirageUi.Dispose();
